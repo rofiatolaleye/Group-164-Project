@@ -54,12 +54,12 @@ The analysis revealed several important financial performance trends:
 7. Branch Performance: All branches recorded negative combined profit-before-tax performance during the period analysed.
 ## MANAGEMENT RECOMMENDATIONS
 Based on the findings, the following areas require management attention:
-- Review procurement and cost-of-sales management to improve gross profit margins.
-- Investigate the significant increase in operating expenses.
-- Review logistics, transportation, diesel and importation-related costs.
-- Evaluate branch-level financial performance to identify opportunities for operational efficiency.
-- Strengthen budget monitoring and expenditure controls.
-- Monitor profitability indicators alongside revenue growth when evaluating business performance.
+- Strengthen diesel consumption monitoring and implement measures to reduce energy costs.
+- Review pricing and procurement strategies to protect gross profit margins from rising importation costs.
+- Review logistics, freight and delivery expenses to improve cost efficiency.
+- Introduce branch-level profitability monitoring and accountability.
+- Strengthen budget monitoring, cost allocation and expenditure controls.
+- Monitor gross profit margins and profitability alongside revenue growth when evaluating business performance.
 ## PROJECT OUTCOME
 The project demonstrates how Power BI can be applied to financial data analysis, data modelling and interactive business intelligence reporting. It provides a structured view of the company's financial performance and highlights the cost and profitability challenges that require management intervention. The project also demonstrates practical application of Power Query, DAX, financial KPI development, star schema modelling and data visualiZation.
 
