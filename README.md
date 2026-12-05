@@ -63,15 +63,19 @@ Based on the findings, the following areas require management attention:
 ## PROJECT OUTCOME
 The project demonstrates how Power BI can be applied to financial data analysis, data modelling and interactive business intelligence reporting. It provides a structured view of the company's financial performance and highlights the cost and profitability challenges that require management intervention. The project also demonstrates practical application of Power Query, DAX, financial KPI development, star schema modelling and data visualiZation.
 
+_
 
 <img width="584" height="335" alt="Executive Summary" src="https://github.com/user-attachments/assets/316b2443-6ad3-49ce-9188-9f14abec9d05" />
 
+_
 
 <img width="595" height="313" alt="Executive Dashboard " src="https://github.com/user-attachments/assets/0b10c5eb-e0ee-4665-9c29-c3541774575e" />
 
- 
+_
+
 <img width="605" height="344" alt="Expenses Breakdown" src="https://github.com/user-attachments/assets/e78a0453-a278-443d-b630-21b9fe7e8e8e" />
 
+_
 
 <img width="605" height="339" alt="Time intelligence" src="https://github.com/user-attachments/assets/6450d6f0-29aa-4da9-88f1-56bb95dcf326" />
 
