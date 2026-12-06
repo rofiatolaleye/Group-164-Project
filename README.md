@@ -24,7 +24,7 @@ The project uses a provided financial analytics case study dataset for FinSight 
 - DimCostCentre – Functional cost pools.
 
 A dynamic Date Table is also created in Power BI using DAX.
-## TOOL AND TECHNIQUE USED
+## TOOLS AND TECHNIQUES USED
   - Microsoft Power BI: Data visualisation, financial reporting and dashboard development.
   - Power Query: Data cleaning and transformation.
   - DAX: Calculated measures, financial metrics and time intelligence.
@@ -66,7 +66,8 @@ The project demonstrates how Power BI can be applied to financial data analysis,
 
 _
 
-<img width="584" height="335" alt="Executive Summary" src="https://github.com/user-attachments/assets/316b2443-6ad3-49ce-9188-9f14abec9d05" />
+<img width="578" height="334" alt="Executive Summary" src="https://github.com/user-attachments/assets/34fd067f-c9fe-4345-92aa-23f548b91b04" />
+
 
 _
 
