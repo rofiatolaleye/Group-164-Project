@@ -22,8 +22,9 @@ The project uses a provided financial analytics case study dataset for FinSight 
 - DimDepartment – Corporate departments.
 - DimBranch – Geographical branches.
 - DimCostCentre – Functional cost pools.
+
 A dynamic Date Table is also created in Power BI using DAX.
-## TOOL USED
+## TOOL AND TECHNIQUE USED
   - Microsoft Power BI: Data visualisation, financial reporting and dashboard development.
   - Power Query: Data cleaning and transformation.
   - DAX: Calculated measures, financial metrics and time intelligence.
@@ -31,7 +32,7 @@ A dynamic Date Table is also created in Power BI using DAX.
   - Microsoft Excel: Data inspection and preliminary analysis, where applicable.
 ## DATA MODELLING
 A star schema data model was implemented to organiZe the financial transaction data and its related dimension tables. The model includes one central fact table (FactFinancialTransactions) connected to the relevant dimension tables. A separate DimDate table was created using DAX to support time-based analysis and year-on-year comparisons.
-## KEY PERFORMANCE INDICATOR
+## KEY PERFORMANCE INDICATORS
 The analysis focuses on the following financial performance indicators:
 - Total Revenue
 - Cost of Sales
